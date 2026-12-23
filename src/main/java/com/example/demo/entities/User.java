@@ -41,6 +41,9 @@ public class User implements UserDetails {
         return username;
     }
 
+    public User() {
+    }
+
     public User(Long id, String username, String email, String password, Roles role) {
         this.id = id;
         this.username = username;
