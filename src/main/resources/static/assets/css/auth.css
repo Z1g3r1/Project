@@ -1,0 +1,232 @@
+/* ==========================================================================
+   CinemaBook — страницы входа и регистрации
+   Подключение: assets/css/auth.css (после styles.css)
+   ========================================================================== */
+
+.auth {
+  padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem);
+}
+
+.auth__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+/* Карточка формы всегда идёт первой в DOM и на мобильных */
+.auth__card {
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.auth__title {
+  font-size: clamp(2rem, 3vw, 2.25rem);
+}
+
+.auth__subtitle {
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.975rem;
+  line-height: 1.6;
+}
+
+.auth__form {
+  margin-top: 1.75rem;
+}
+
+.auth__options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-top: -0.2rem;
+}
+
+.auth__forgot {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: 4px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.auth__forgot:hover {
+  color: var(--accent-hover);
+  text-decoration-color: currentColor;
+}
+
+.auth__submit {
+  margin-top: 0.2rem;
+}
+
+.auth__switch {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.auth__switch-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: 0.2rem;
+  padding-inline: 0.15rem;
+  border-radius: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: 4px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.auth__switch-link:hover {
+  color: var(--accent-hover);
+  text-decoration-color: currentColor;
+}
+
+/* Промо-блок */
+.auth__promo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 320px;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 78% 16%, var(--accent-soft) 0%, transparent 42%),
+    linear-gradient(155deg, var(--surface-2) 0%, var(--surface) 52%, var(--bg) 100%);
+  box-shadow: var(--shadow-md);
+}
+
+.auth__promo-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.auth__promo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 17, 21, 0.18) 0%,
+    rgba(15, 17, 21, 0.62) 46%,
+    rgba(15, 17, 21, 0.96) 100%
+  );
+}
+
+.auth__promo-content {
+  max-width: 440px;
+}
+
+.auth__promo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 32px;
+  padding: 0.3rem 0.75rem;
+  margin-bottom: 1.1rem;
+  border: 1px solid var(--glass-strong);
+  border-radius: var(--radius-pill);
+  background-color: rgba(15, 17, 21, 0.72);
+  color: var(--text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.auth__promo-badge::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-glow);
+}
+
+.auth__promo-title {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.2;
+}
+
+.auth__promo-text {
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.auth__promo-list {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.auth__promo-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--text);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.auth__promo-item::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 6px;
+  height: 11px;
+  margin: 0.28rem 0.35rem 0 0.2rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+}
+
+@media (min-width: 600px) {
+  .auth__layout {
+    gap: 1.75rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .auth__layout {
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: 2rem;
+  }
+
+  .auth__promo {
+    min-height: 100%;
+  }
+}

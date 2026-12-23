@@ -1,10 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CinemaBook — онлайн-бронирование билетов в кино: афиша новых фильмов, удобные сеансы и лучшие места без очередей.">
+  <meta name="theme-color" content="#0F1115">
+  <title>Афиша фильмов и онлайн-бронирование билетов | CinemaBook</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
 
+  <!-- Header -->
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a class="logo" href="/" aria-label="CinemaBook — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M8 5.5v13l11-6.5-11-6.5Z"/>
+          </svg>
+        </span>
+        <span class="logo__text">Cinema<span class="logo__accent">Book</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__box" aria-hidden="true">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </span>
+      </button>
+
+      <nav class="site-nav site-nav--collapsible" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="/" aria-current="page">Афиша</a></li>
+          <li><a class="site-nav__link" href="#">Кинотеатры</a></li>
+          <li><a class="site-nav__link" href="#">Расписание</a></li>
+          <li><a class="site-nav__link" href="#">Акции</a></li>
+          <li><a class="site-nav__link" href="#">Контакты</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm site-nav__cta" href="/login">Войти</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          class="hero__image"
+          src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1920&q=80"
+          alt="Ряды кресел в полумраке кинозала перед началом сеанса"
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Онлайн-бронирование билетов</p>
+          <h1 class="hero__title" id="hero-title">Ваш вечер в кино начинается <span class="text-accent">здесь</span></h1>
+          <p class="hero__text">Выбирайте фильм, удобный кинотеатр и лучшие места. Бронируйте билеты онлайн — без очередей и лишних хлопот.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="/movies">
+              Выбрать фильм
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M5 12h14"/>
+                <path d="m13 6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a class="btn btn--secondary btn--lg" href="#how-it-works">Как это работает</a>
+          </div>
+
+          <dl class="hero__stats" aria-label="CinemaBook в цифрах">
+            <div class="hero__stat">
+              <dt class="hero__stat-label">кинотеатров-партнёров</dt>
+              <dd class="hero__stat-value">12</dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">фильмов в афише</dt>
+              <dd class="hero__stat-value">40+</dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">на онлайн-бронирование</dt>
+              <dd class="hero__stat-value">2 мин</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Особые показы -->
+    <section class="events" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <div class="events__banner">
+          <div class="events__media">
+            <img
+              class="events__image"
+              src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1200&q=80"
+              alt="Атмосферный кадр со съёмочной площадки"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <div class="events__content">
+            <p class="eyebrow">Особые показы</p>
+            <h2 class="events__title" id="events-title">Ночь классики: три фильма подряд</h2>
+            <p class="events__text">Каждую пятницу в 22:00 мы показываем легендарные картины, которые стоит увидеть на большом экране. Один билет — три сеанса и атмосфера настоящего ночного кино.</p>
+            <ul class="events__list">
+              <li class="events__item">Три культовых фильма в отреставрированном качестве</li>
+              <li class="events__item">Короткое вступление от кинокритика перед каждым показом</li>
+              <li class="events__item">Большой попкорн и напиток в подарок</li>
+            </ul>
+            <div class="events__actions">
+              <a class="btn btn--primary" href="#">Смотреть программу</a>
+              <a class="btn btn--secondary" href="#">Все события</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему CinemaBook -->
+    <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <div class="section__header-text">
+            <p class="eyebrow">Почему CinemaBook</p>
+            <h2 class="section__title" id="benefits-title">Кино без очередей и лишних забот</h2>
+            <p class="section__text">Мы собрали всё, что нужно для удобного похода в кинотеатр, в одном сервисе.</p>
+          </div>
+        </div>
+
+        <div class="benefits__grid">
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z"/>
+                <path d="M14 6v2M14 11v2M14 16v2"/>
+              </svg>
+            </span>
+            <h3 class="benefit-card__title">Бронь за пару минут</h3>
+            <p class="benefit-card__text">Выбирайте фильм, сеанс и места онлайн. Билеты приходят на почту сразу после оплаты.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/>
+                <path d="M4 11a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2H6v-2a2 2 0 0 0-2-2Z"/>
+                <path d="M5 18v2M19 18v2"/>
+              </svg>
+            </span>
+            <h3 class="benefit-card__title">Лучшие места — ваши</h3>
+            <p class="benefit-card__text">Схема зала показывает свободные кресла в реальном времени. Выбирайте обзор и комфорт.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
+                <path d="M2.5 10h19"/>
+                <path d="M6 15h4"/>
+              </svg>
+            </span>
+            <h3 class="benefit-card__title">Оплата без сюрпризов</h3>
+            <p class="benefit-card__text">Итоговая стоимость видна до оплаты. Никаких скрытых сборов и переплат в кассе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="section steps" id="how-it-works" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <div class="section__header-text">
+            <p class="eyebrow">Как это работает</p>
+            <h2 class="section__title" id="steps-title">Забронировать билет — три простых шага</h2>
+            <p class="section__text">От выбора фильма до билета на телефоне — весь путь занимает не больше пары минут.</p>
+          </div>
+        </div>
+
+        <ol class="steps__list">
+          <li class="step-card">
+            <span class="step-card__number" aria-hidden="true">01</span>
+            <h3 class="step-card__title">Выберите фильм и сеанс</h3>
+            <p class="step-card__text">Откройте афишу, посмотрите трейлер и выберите удобные дату, время и кинотеатр.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-card__number" aria-hidden="true">02</span>
+            <h3 class="step-card__title">Отметьте места на схеме зала</h3>
+            <p class="step-card__text">Свободные кресла подсвечены. Нажмите на подходящие — мы сохраним ваш выбор до оплаты.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-card__number" aria-hidden="true">03</span>
+            <h3 class="step-card__title">Получите билеты онлайн</h3>
+            <p class="step-card__text">Оплатите бронь удобным способом. Электронные билеты придут на email и сохранятся в личном кабинете.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Призыв к регистрации -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__panel">
+          <div class="cta__content">
+            <p class="eyebrow">Начните с CinemaBook</p>
+            <h2 class="cta__title" id="cta-title">Ваш следующий сеанс уже ждёт</h2>
+            <p class="cta__text">Создайте аккаунт, чтобы бронировать билеты за пару минут, хранить историю заказов и первыми узнавать о премьерах.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--primary btn--lg" href="/register">Создать аккаунт</a>
+            <a class="btn btn--secondary btn--lg" href="/login">Войти</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="logo" href="/" aria-label="CinemaBook — на главную">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path d="M8 5.5v13l11-6.5-11-6.5Z"/>
+              </svg>
+            </span>
+            <span class="logo__text">Cinema<span class="logo__accent">Book</span></span>
+          </a>
+          <p class="site-footer__about">CinemaBook — сервис онлайн-бронирования билетов в кино. Помогаем выбрать фильм, удобный сеанс и лучшие места.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-labelledby="footer-cinema-title">
+          <p class="site-footer__title" id="footer-cinema-title">Кино</p>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="/">Афиша</a></li>
+            <li><a class="site-footer__link" href="#">Кинотеатры</a></li>
+            <li><a class="site-footer__link" href="#">Расписание сеансов</a></li>
+            <li><a class="site-footer__link" href="#">Акции и скидки</a></li>
+          </ul>
+        </nav>
+
+        <nav class="site-footer__col" aria-labelledby="footer-help-title">
+          <p class="site-footer__title" id="footer-help-title">Помощь</p>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="#">Вопросы и ответы</a></li>
+            <li><a class="site-footer__link" href="#">Возврат билетов</a></li>
+            <li><a class="site-footer__link" href="#">Пользовательское соглашение</a></li>
+            <li><a class="site-footer__link" href="/register">Регистрация</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__col">
+          <p class="site-footer__title">Контакты</p>
+          <address class="site-footer__contacts">
+            <a class="site-footer__contact" href="tel:+74951234567">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+              +7 (495) 123-45-67
+            </a>
+            <a class="site-footer__contact" href="mailto:hello@cinemabook.ru">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              hello@cinemabook.ru
+            </a>
+            <p class="site-footer__address">Москва, ул. Кинотеатральная, 12<br>Ежедневно с 09:00 до 23:00</p>
+          </address>
+          <ul class="site-footer__socials" aria-label="CinemaBook в социальных сетях">
+            <li><a class="site-footer__social" href="#" aria-label="CinemaBook во ВКонтакте">VK</a></li>
+            <li><a class="site-footer__social" href="#" aria-label="CinemaBook в Telegram">TG</a></li>
+            <li><a class="site-footer__social" href="#" aria-label="CinemaBook на YouTube">YT</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-current-year>2026</span> CinemaBook. Все права защищены.</p>
+        <a class="site-footer__bottom-link" href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Локальные инструкции для AI-агента (не коммитить)
+AGENTS.md
+AGENT.md

@@ -14,10 +14,16 @@ import org.springframework.security.web.context.HttpSessionSecurityContextReposi
 @EnableMethodSecurity
 @Configuration
 public class SecurityConfig {
+    @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) {
         http
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/", "/register", "/login", "/index").permitAll()
+                        .requestMatchers(
+                                "/", "/index", "/index.html",
+                                "/register", "/register.html",
+                                "/login", "/login.html",
+                                "/assets/**", "/favicon.ico", "/error"
+                        ).permitAll()
                         .requestMatchers("/admin/**").hasRole("ADMIN")
                         .anyRequest().authenticated()
                 )
@@ -26,6 +32,10 @@ public class SecurityConfig {
                         .logoutSuccessUrl("/")
                         .invalidateHttpSession(true)
                         .deleteCookies("JSESSIONID")
+                        .permitAll())
+                .formLogin(form -> form
+                        .loginPage("/login")
+                        .defaultSuccessUrl("/", true)
                         .permitAll())
                 .securityContext(context -> context
                         .securityContextRepository(new HttpSessionSecurityContextRepository()))
